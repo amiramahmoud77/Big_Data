@@ -1,0 +1,9 @@
+{
+  "name": "node-demo",
+  "version": "1.0.0",
+  "description": "Library demo: first steps with Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
